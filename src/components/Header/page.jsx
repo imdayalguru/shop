@@ -33,7 +33,7 @@ const Header = ({ openCartModal, product = [], totalPrice = 0 }) => {
       { label: "Phone", value: "4" },
       { label: "Watch", value: "5" },
       { label: "Mouse", value: "6" },
-      { label: "Tablets", value: "7" },
+      { label: "Tablet", value: "7" },
     ],
     [],
   );
